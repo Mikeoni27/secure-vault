@@ -28,7 +28,7 @@ function App() {
 
     try {
       const endpoint = mode === 'encrypt' ? '/api/encrypt' : '/api/decrypt';
-      const response = await axios.post(`http://localhost:3001${endpoint}`, formData, {
+      const response = await axios.post(`https://secure-vault-2y1g.onrender.com${endpoint}`, formData, {
         responseType: 'blob', // Important for downloading files
       });
 
