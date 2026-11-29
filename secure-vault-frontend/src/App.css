@@ -1,0 +1,83 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  max-width: 400px;
+}
+
+h1 { margin-top: 0; }
+.subtitle { color: #888; margin-bottom: 30px; font-size: 14px; }
+
+.toggle {
+  display: flex;
+  margin-bottom: 20px;
+  background: #2a2a2a;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.toggle button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: #888;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.toggle button.active {
+  background: #3b82f6;
+  color: white;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input[type="file"], input[type="password"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #2a2a2a;
+  color: white;
+}
+
+.process-btn {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: #10b981;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.process-btn:disabled {
+  background: #333;
+  cursor: not-allowed;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #10b981;
+}
